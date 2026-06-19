@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report>
+  <files>24</files>
+  <directories>1</directories>
+  <totalSize>9371940</totalSize>
+  <extensions>
+    <extension name=".jpg" count="5"/>
+    <extension name=".pptx" count="4"/>
+    <extension name=".xlsx" count="3"/>
+    <extension name=".svg" count="3"/>
+    <extension name=".png" count="5"/>
+    <extension name=".ico" count="2"/>
+    <extension name=".pdf" count="2"/>
+  </extensions>
+</report>
